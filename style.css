@@ -4,13 +4,10 @@ body{
 }
 
 .name{
-    
     color:#790044;
     font-size:50px;
-    text-align:center;
-     
+    text-align:center; 
 }
-
 
 .stars{
     color: #790044;
@@ -18,17 +15,14 @@ body{
     text-align:center;
 }
 
-
 .heading{
     font-family:didot;
     color:#790044;
-    font-size:30px;
-    
+    font-size:30px;   
 }
 
 .p{
     font-family: didot;
     font-size: 20px;
     color:#ba4f5d;
-    
 }
